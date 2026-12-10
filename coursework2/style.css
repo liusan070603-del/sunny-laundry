@@ -1,0 +1,109 @@
+/* index page */
+body {
+  background-color: #ffffff;
+  color: #1f3a4d;
+}
+
+.navbar {
+  background-color: #bfe3f2;
+}
+
+.navbar-brand,.nav-link {
+  color: #1f3a4d;
+}
+
+.nav-link:hover {
+  color: #1f6c94;
+}
+
+.nav-link.active {
+  border-bottom: 3px solid #ffc94d;
+  color: #1f3a4d;
+}
+
+.hero {
+  background-color: #e3f4fa;
+}
+
+.btn-main {
+  background-color: #2a86b8;
+  border-color: #2a86b8;
+  color: white;
+}
+
+.btn-main:hover {
+  background-color: #1f6c94;
+  border-color: #1f6c94;
+  color: white;
+}
+
+.card {
+  border: 1px solid #d5ecf5;
+  border-radius: 12px;
+  background-color: white;
+}
+
+#result {
+  color: #1f6c94;
+}
+
+.stepsection {
+  background-color: #fbf1dc;
+}
+
+.stepnumber {
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background-color: #ffc94d;
+  color: #1f3a4d;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* at the top of each inner page */
+.page-header {
+  background-color: #e3f4fa;
+  border-bottom: 3px solid #ffc94d;
+}
+
+.btn-outline-main {
+  border: 1px solid #2a86b8;
+  color: #2a86b8;
+  background-color: white;
+}
+
+.btn-outline-main:hover,
+.btn-outline-main.active {
+  background-color: #2a86b8;
+  color: white;
+}
+
+.badge-sun {
+  background-color: #ffc94d;
+  color: #1f3a4d;
+}
+
+.price {
+  color: #1f6c94;
+}
+
+.error-text {
+  color: #c62828;
+  display: block;
+  min-height: 1.2em;
+}
+
+.stage {
+  border: 2px solid #e5c10d;
+  border-radius: 6px;
+  color: #0858a9;
+}
+
+.stage-pending {
+  border: none;
+  border-radius: 6px;
+  color: #94a3b8;
+}
